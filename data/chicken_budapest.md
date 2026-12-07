@@ -1,3 +1,8 @@
+---
+layout: default
+title: Chicken Breasts à la Budapest
+---
+
 # Chicken Breasts à la Budapest
 
 ## Ingredients

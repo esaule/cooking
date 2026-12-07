@@ -1,0 +1,9 @@
+title: Recipes
+description: A collection of recipes
+theme: minima
+
+plugins:
+  - jekyll-feed
+
+include:
+  - data

@@ -1,3 +1,8 @@
+---
+layout: default
+title: Pâte sablée
+---
+
 # Pâte sablée
 
 ## Ingrédients

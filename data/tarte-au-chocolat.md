@@ -1,3 +1,8 @@
+---
+layout: default
+title: Tarte au chocolat
+---
+
 # Tarte au chocolat
 
 Pour 6 personnes. Préparation : 15 minutes. Cuisson : 50 minutes.

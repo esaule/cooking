@@ -1,3 +1,8 @@
+---
+layout: default
+title: Pâte à crêpes
+---
+
 # Pâte à crêpes
 
 Pour 8 à 10 personnes. Préparation : 10 minutes. Cuisson : 1 à 2 minutes par face.

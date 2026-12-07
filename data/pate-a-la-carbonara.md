@@ -1,3 +1,8 @@
+---
+layout: default
+title: Pâtes à la carbonara
+---
+
 # Pâtes à la carbonara
 
 Pour 4 personnes. Sans crème fraîche.

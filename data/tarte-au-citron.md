@@ -1,3 +1,8 @@
+---
+layout: default
+title: Tarte au citron
+---
+
 # Tarte au citron
 
 ## Ingredients

@@ -1,3 +1,8 @@
+---
+layout: default
+title: Mousse au chocolat
+---
+
 # Mousse au chocolat
 
 Pour 8 personnes. Préparation : 20 minutes. Réfrigération : 3 heures.

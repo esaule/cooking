@@ -1,3 +1,8 @@
+---
+layout: default
+title: Pâte brisée vite faite
+---
+
 # Pâte brisée vite faite
 
 ## Ingrédients

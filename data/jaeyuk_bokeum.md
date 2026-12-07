@@ -1,3 +1,8 @@
+---
+layout: default
+title: Jaeyuk Bokkeum
+---
+
 # Jaeyuk Bokkeum
 
 ## Ingredients
