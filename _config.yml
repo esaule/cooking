@@ -1,9 +1,14 @@
 title: Recipes
 description: A collection of recipes
 theme: minima
+header_pages:
+  - categories.md
 
 plugins:
   - jekyll-feed
 
 include:
   - data
+
+exclude:
+  - recipe-markdown

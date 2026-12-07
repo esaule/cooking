@@ -1,6 +1,10 @@
 ---
 layout: default
 title: Jaeyuk Bokkeum
+type: main
+language: en
+origin: korean
+tags: [pork, stir-fry, main, korean]
 ---
 
 # Jaeyuk Bokkeum

@@ -1,6 +1,10 @@
 ---
 layout: default
 title: Chicken Breasts à la Budapest
+type: main
+language: en
+origin: hungarian
+tags: [chicken, main, hungarian]
 ---
 
 # Chicken Breasts à la Budapest

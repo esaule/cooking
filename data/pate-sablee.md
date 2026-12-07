@@ -1,6 +1,10 @@
 ---
 layout: default
 title: Pâte sablée
+type: baking
+language: fr
+origin: french
+tags: [pastry, baking, french]
 ---
 
 # Pâte sablée

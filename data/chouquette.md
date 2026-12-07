@@ -1,6 +1,10 @@
 ---
 layout: default
 title: Chouquettes
+type: dessert
+language: fr
+origin: french
+tags: [pastry, dessert, french]
 ---
 
 # Chouquettes

@@ -1,6 +1,10 @@
 ---
 layout: default
 title: Tarte au chocolat
+type: dessert
+language: fr
+origin: french
+tags: [chocolate, tart, dessert, french]
 ---
 
 # Tarte au chocolat

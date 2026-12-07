@@ -1,6 +1,10 @@
 ---
 layout: default
 title: Pâte à crêpes
+type: dessert
+language: fr
+origin: french
+tags: [crepe, dessert, french]
 ---
 
 # Pâte à crêpes

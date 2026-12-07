@@ -1,6 +1,10 @@
 ---
 layout: default
 title: Pâtes à la carbonara
+type: main
+language: fr
+origin: italian
+tags: [pasta, main, italian]
 ---
 
 # Pâtes à la carbonara

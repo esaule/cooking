@@ -1,6 +1,10 @@
 ---
 layout: default
 title: Tarte au citron
+type: dessert
+language: en
+origin: french
+tags: [lemon, tart, dessert, french]
 ---
 
 # Tarte au citron

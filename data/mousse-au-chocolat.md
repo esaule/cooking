@@ -1,6 +1,10 @@
 ---
 layout: default
 title: Mousse au chocolat
+type: dessert
+language: fr
+origin: french
+tags: [chocolate, dessert, french]
 ---
 
 # Mousse au chocolat
