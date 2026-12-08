@@ -1,13 +1,13 @@
 ---
 layout: default
-title: Crème aux œufs de ma maman
+title: Crème aux œufs 
 type: dessert
 language: fr
 origin: french
 tags: [crème aux œufs, dessert, flan, vanille]
 ---
 
-# Crème aux œufs de ma maman
+# Crème aux œufs 
 
 Préparation : 15 min · Cuisson : 35 min · Pour environ 6 personnes
 
