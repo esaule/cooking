@@ -13,7 +13,7 @@ tags: [pound cake, cake, baking]
 
 - Butter, equal in weight to the eggs, plus some for greasing the mold
 - Sugar, equal in weight to the eggs
-- Eggs, weighed
+- Eggs, weighed (about 3 to 5)
 - Flour, equal in weight to the eggs
 - A pinch of salt
 - Optional flavoring, such as orange flower water
