@@ -1,13 +1,13 @@
 ---
 layout: default
-title: Pâte brisée vite faite
+title: Pâte brisée
 type: baking
 language: fr
 origin: french
 tags: [pastry, baking, french]
 ---
 
-# Pâte brisée vite faite
+# Pâte brisée 
 
 ## Ingrédients
 
