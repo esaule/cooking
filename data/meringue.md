@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Meringue : recette facile
+title: Meringue 
 type: dessert
 language: fr
 origin: french
