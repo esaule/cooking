@@ -50,3 +50,7 @@ tags: [lemon, tart, dessert, french]
 2. Pour the lemon filling into the crust.
 3. Bake for 20 minutes.
 4. Allow the tart to cool before serving.
+
+## Note
+
+You can add [meringue]({% link data/meringue.md %}) on top of the tart.
